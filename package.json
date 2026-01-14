@@ -11,11 +11,13 @@
   "license": "ISC",
   "dependencies": {
     "dotenv": "^17.2.3",
-    "pg": "^8.16.3"
+    "drizzle-orm": "^0.45.1",
+    "pg": "^8.17.0"
   },
   "devDependencies": {
     "@types/node": "^25.0.8",
     "@types/pg": "^8.16.0",
+    "drizzle-kit": "^0.31.8",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   }

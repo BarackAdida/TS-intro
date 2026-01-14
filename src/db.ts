@@ -1,5 +1,6 @@
 import { Pool } from "pg"
 import dotenv from "dotenv"
+import { drizzle } from "drizzle-orm/node-postgres"
 
 dotenv.config();
 
@@ -14,3 +15,5 @@ export const pool = new Pool({
 pool.on("connect", () => {
     console.log("Connected to the db")
 })
+
+export const db = drizzle(pool)
